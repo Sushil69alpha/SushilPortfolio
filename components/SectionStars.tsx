@@ -83,3 +83,4 @@ export default function SectionStars({ starCount = 150, speed = 0.3 }: SectionSt
   )
 }
 
+

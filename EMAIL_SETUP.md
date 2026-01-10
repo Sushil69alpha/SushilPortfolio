@@ -62,3 +62,4 @@ You can use any SMTP service (SendGrid, Mailgun, etc.) by updating the SMTP conf
 - Use App Passwords, not your regular Gmail password
 - For production, consider using a dedicated email service like Resend or SendGrid
 
+

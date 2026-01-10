@@ -7,9 +7,9 @@ import Planet from '@/components/Planet'
 
 const experiences = [
   {
-    company: 'ISRO (URSC), Bangalore',
+    company: 'Indian Space Research Organisation (URSC), Bangalore',
     role: 'Software Development Engineer (Full Time)',
-    period: 'Jan 2025 to Present',
+    period: 'April 2025 to Present',
     highlights: [
       'Developed and maintained full-stack web applications for the Quality Management System (QMS) program using PHP, JavaScript, HTML, and CSS',
       'Built responsive and cross-browser compatible interfaces, improving system accessibility and user adoption across departments',
@@ -17,6 +17,18 @@ const experiences = [
       'Applied machine learning algorithms for functional project modules, enhancing data analytics, prediction accuracy, and decision-making',
       'Ensured scalability, performance optimization, and security of enterprise-level applications in line with organizational standards',
       'Collaborated with scientists and cross-functional engineering teams, contributing to the end-to-end Software Development Lifecycle (SDLC) from requirement gathering to deployment',
+    ],
+  },
+  {
+    company: 'Horizon Ventures',
+    role: 'Prompt Engineer / AI Engineer (Intern)',
+    period: 'Jan 2025 to Mar 2025',
+    highlights: [
+      'Developed AI-powered web applications for document editing using models like ChatGPT, DeepSeek, Replit, Cursor, Claude, Grok, CoPilot, Lemma, and LM Studios to enhance content generation through advanced prompting',
+      'Built an intelligent screen recording and automation system that records tasks and replicates them using frameworks such as Selenium, PyAutoGUI (for keyboard and mouse interaction), and PyWhatKit',
+      'Designed and deployed an attendance app that allows drivers and employees to log attendance and upload work-related videos for real-time tracking and analysis',
+      'Leveraged multiple AI models and automation tools to streamline workflows, enhance task automation, and improve efficiency in AI-driven applications',
+      'Researched, tested, and optimized AI and automation solutions by integrating various LLMs and automation frameworks to build scalable, efficient, and user-friendly applications',
     ],
   },
   {
@@ -32,19 +44,7 @@ const experiences = [
       'Collaborated with cross-functional teams to resolve technical issues and optimize software usability',
       'Recognized with the Bravo Award for outstanding performance as the best employee',
     ],
-  },
-  {
-    company: 'Horizon Ventures',
-    role: 'Prompt Engineer / AI Engineer (Intern)',
-    period: 'Mar 2024 to June 2024',
-    highlights: [
-      'Developed AI-powered web applications for document editing using models like ChatGPT, DeepSeek, Replit, Cursor, Claude, Grok, CoPilot, Lemma, and LM Studios to enhance content generation through advanced prompting',
-      'Built an intelligent screen recording and automation system that records tasks and replicates them using frameworks such as Selenium, PyAutoGUI (for keyboard and mouse interaction), and PyWhatKit',
-      'Designed and deployed an attendance app that allows drivers and employees to log attendance and upload work-related videos for real-time tracking and analysis',
-      'Leveraged multiple AI models and automation tools to streamline workflows, enhance task automation, and improve efficiency in AI-driven applications',
-      'Researched, tested, and optimized AI and automation solutions by integrating various LLMs and automation frameworks to build scalable, efficient, and user-friendly applications',
-    ],
-  },
+  }
 ]
 
 export default function Experience() {

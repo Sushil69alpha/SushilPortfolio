@@ -96,3 +96,4 @@ npm run dev
 - Service and Template IDs are also safe
 - EmailJS handles all email sending securely
 
+
